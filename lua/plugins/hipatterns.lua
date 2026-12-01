@@ -1,0 +1,51 @@
+return {}
+-- manual parser for color schemes. deprecated in favour of css_variables LS
+--return {
+--  "nvim-mini/mini.hipatterns",
+--  opts = function(_, opts)
+--    local hi = require("mini.hipatterns")
+--    local swatch = " ●"
+--
+--    local function rgb_hex(text)
+--      local r, g, b = text:match("(%d+)%s*,%s*(%d+)%s*,%s*(%d+)")
+--      return string.format("#%02x%02x%02x", tonumber(r), tonumber(g), tonumber(b))
+--    end
+--
+--    -- Patterns end in "()", so the submatch is empty and sits after the match;
+--    -- the colour comes from the full match.
+--    local function rgb_group(_, _, data)
+--      return hi.compute_hex_color_group(rgb_hex(data.full_match), "fg")
+--    end
+--
+--    local function hex_group(_, _, data)
+--      return hi.compute_hex_color_group(data.full_match, "fg")
+--    end
+--
+--    local function swatch_extmark(_, _, data)
+--      return {
+--        virt_text = { { swatch, data.hl_group } },
+--        virt_text_pos = "inline",
+--        priority = 2000,
+--      }
+--    end
+--
+--    opts.highlighters = opts.highlighters or {}
+--
+--    opts.highlighters.hex_color = {
+--      pattern = "#%x%x%x%x%x%x%f[%X]()",
+--      group = hex_group,
+--      extmark_opts = swatch_extmark,
+--    }
+--    opts.highlighters.ts_color = {
+--      pattern = "%f[%w_]color%(%s*%d+%s*,%s*%d+%s*,%s*%d+[^)]*%)()",
+--      group = rgb_group,
+--      extmark_opts = swatch_extmark,
+--    }
+--    opts.highlighters.css_rgb = {
+--      pattern = "rgba?%(%s*%d+%s*,%s*%d+%s*,%s*%d+[^)]*%)()",
+--      group = rgb_group,
+--      extmark_opts = swatch_extmark,
+--    }
+--    return opts
+--  end,
+--}

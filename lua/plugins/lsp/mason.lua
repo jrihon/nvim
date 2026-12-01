@@ -32,6 +32,7 @@ local mason_ensure_installed = {
     "terraformls", -- terraform
     "cssls",        -- css
     "nextflow_ls",        -- nextflow
+    "css-variables-language-server",        -- css swatches and completion
 }
 
 return {

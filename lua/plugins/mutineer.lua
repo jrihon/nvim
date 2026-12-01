@@ -4,7 +4,7 @@
 
 
 return({
-  "jrihon/mutineer.lua", 
+  "jrihon/mutineer.lua",
   opts = {
       lineCommentSymbols = {
       lisp = ';',
@@ -14,6 +14,7 @@ return({
       typst = "//",
       toml = "#",
       typescriptreact = "//",
+      nextflow = "//",
       terraform = "#",
     },
   },

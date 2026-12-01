@@ -59,3 +59,9 @@ vim.cmd[[inoremap <S-Up> <Nop>]]
 vim.cmd[[inoremap <S-Down> <Nop>]]
 vim.cmd[[inoremap <S-Left> <Nop>]]
 vim.cmd[[inoremap <S-Right> <Nop>]]
+
+-- color swatches
+-- For reference, the css_variables Language-Server scans slowly
+-- The buffer needs to be interacted with, prompting a reload of the LSP's output,
+-- which ultimately give the necessary colours.
+vim.lsp.document_color.enable(true, nil, { style = " ●" })
